@@ -1,0 +1,44 @@
+# ─── Python / Backend ────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.env
+.venv
+venv/
+env/
+*.db
+*.sqlite3
+uvicorn.log
+*.log
+
+# ─── Flutter / Dart ──────────────────────────────────────
+eventgo_flutter/.dart_tool/
+eventgo_flutter/.flutter-plugins
+eventgo_flutter/.flutter-plugins-dependencies
+eventgo_flutter/.packages
+eventgo_flutter/build/
+eventgo_flutter/android/.gradle/
+eventgo_flutter/android/local.properties
+eventgo_flutter/android/key.properties
+eventgo_flutter/android/app/google-services.json
+eventgo_flutter/ios/Flutter/flutter_export_environment.sh
+eventgo_flutter/ios/Pods/
+eventgo_flutter/ios/.symlinks/
+eventgo_flutter/pubspec.lock
+
+# ─── IDEs ────────────────────────────────────────────────
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# ─── PDFs / assets de documentación (grandes) ───────────
+# Comenta estas líneas si quieres incluirlos en el repo
+# *.pdf
+# *.docx
+# *.png
